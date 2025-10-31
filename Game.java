@@ -15,13 +15,13 @@ public class Game {
         System.out.print("Enter Player 1 name (or type AI for AI):");
         String input = sc.nextLine();
 
-        if (input.equals("AI")) player1 = new Player("AI", true);
+        if (input.equals("AI")) player1 = new Player("AI1", true);
         else player1 = new Player(input, false);
 
         System.out.print("Enter Player 2 name (or type AI for AI):");
         input = sc.nextLine();
 
-        if (input.equals("AI")) player2 = new Player("AI", true);
+        if (input.equals("AI")) player2 = new Player("AI2", true);
         else player2 = new Player(input, false);
     }
 
@@ -91,3 +91,4 @@ public class Game {
         return playAgain.equals("yes");
     }
 }
+
